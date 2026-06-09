@@ -1,0 +1,41 @@
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 409:Plugin executed on: 'win32'
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 410:Plugin executed with python version: '3.11.5 (main, Sep 17 2025, 01:04:48) [MSC v.1944 64 bit (AMD64)]'
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 411:KiCad build version: 9.0.6
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 412:Plugin version: 4.0.3
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 413:Frame repr: <wx._core.Frame object at 0x0000018683E8C430>
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 437:Preparing replicator with F4 as a reference
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.replicate_layout 117:getting a list of all footprints on board
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 485:source anchor footprint is 'F4'
+Located on: ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE/']
+With filenames: ['ZONES.kicad_sch', 'ADC_ZONE.kicad_sch']
+With sheet_id:['/ZONES_8W/', '/ZONES_8W/ADC_ZONE/']
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 492:Corresponding footprints are 
+[('F10', ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE6/']), ('F13', ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE9/']), ('F14', ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE10/']), ('F7', ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE3/']), ('F15', ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE11/']), ('F12', ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE8/']), ('F4', ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE/']), ('F11', ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE7/']), ('F8', ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE4/']), ('F9', ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE5/']), ('F5', ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE1/']), ('F6', ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE2/'])]
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 504:Showing dialog
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.replicate_layout 472:constructing a list of sheets suitable for replication on level:'/ZONES_8W/ADC_ZONE/', file:'ADC_ZONE.kicad_sch'
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.replicate_layout 509:suitable sheets are:[['/ZONES_8W/', '/ZONES_8W/ADC_ZONE1/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE10/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE11/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE2/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE3/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE4/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE5/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE6/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE7/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE8/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE9/']]
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1512:Level selected: ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE/']
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1336:Filtering list of tracks
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 510:Toolbar position: wx.Point(-34, 77)
+03-30 13:20:25 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 515:Dialog position: wx.Point(-473, 77)
+03-30 13:20:35 com_github_MitjaNemec_ReplicateLayout.replicate_layout 472:constructing a list of sheets suitable for replication on level:'/ZONES_8W/ADC_ZONE/', file:'ADC_ZONE.kicad_sch'
+03-30 13:20:35 com_github_MitjaNemec_ReplicateLayout.replicate_layout 509:suitable sheets are:[['/ZONES_8W/', '/ZONES_8W/ADC_ZONE1/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE10/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE11/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE2/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE3/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE4/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE5/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE6/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE7/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE8/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE9/']]
+03-30 13:20:35 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1512:Level selected: ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE/']
+03-30 13:20:35 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1336:Filtering list of tracks
+03-30 13:20:36 com_github_MitjaNemec_ReplicateLayout.replicate_layout 472:constructing a list of sheets suitable for replication on level:'/ZONES_8W/ADC_ZONE/', file:'ADC_ZONE.kicad_sch'
+03-30 13:20:36 com_github_MitjaNemec_ReplicateLayout.replicate_layout 509:suitable sheets are:[['/ZONES_8W/', '/ZONES_8W/ADC_ZONE1/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE10/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE11/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE2/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE3/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE4/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE5/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE6/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE7/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE8/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE9/']]
+03-30 13:20:36 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1512:Level selected: ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE/']
+03-30 13:20:36 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1336:Filtering list of tracks
+03-30 13:20:36 com_github_MitjaNemec_ReplicateLayout.replicate_layout 472:constructing a list of sheets suitable for replication on level:'/ZONES_8W/ADC_ZONE/', file:'ADC_ZONE.kicad_sch'
+03-30 13:20:36 com_github_MitjaNemec_ReplicateLayout.replicate_layout 509:suitable sheets are:[['/ZONES_8W/', '/ZONES_8W/ADC_ZONE1/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE10/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE11/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE2/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE3/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE4/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE5/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE6/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE7/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE8/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE9/']]
+03-30 13:20:36 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1512:Level selected: ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE/']
+03-30 13:20:36 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1336:Filtering list of tracks
+03-30 13:20:37 com_github_MitjaNemec_ReplicateLayout.replicate_layout 472:constructing a list of sheets suitable for replication on level:'/ZONES_8W/ADC_ZONE/', file:'ADC_ZONE.kicad_sch'
+03-30 13:20:37 com_github_MitjaNemec_ReplicateLayout.replicate_layout 509:suitable sheets are:[['/ZONES_8W/', '/ZONES_8W/ADC_ZONE1/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE10/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE11/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE2/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE3/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE4/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE5/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE6/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE7/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE8/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE9/']]
+03-30 13:20:37 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1512:Level selected: ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE/']
+03-30 13:20:37 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1336:Filtering list of tracks
+03-30 13:20:38 com_github_MitjaNemec_ReplicateLayout.replicate_layout 472:constructing a list of sheets suitable for replication on level:'/ZONES_8W/ADC_ZONE/', file:'ADC_ZONE.kicad_sch'
+03-30 13:20:38 com_github_MitjaNemec_ReplicateLayout.replicate_layout 509:suitable sheets are:[['/ZONES_8W/', '/ZONES_8W/ADC_ZONE1/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE10/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE11/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE2/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE3/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE4/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE5/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE6/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE7/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE8/'], ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE9/']]
+03-30 13:20:38 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1512:Level selected: ['/ZONES_8W/', '/ZONES_8W/ADC_ZONE/']
+03-30 13:20:38 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1336:Filtering list of tracks
+03-30 13:20:40 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 329:User canceled the dialog

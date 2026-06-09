@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>1.9 inch LCD Distinct Layout Lab</title>
+    <style>
+      :root {
+        --page-bg: #0f172a;
+        --card-border: #1f2937;
+        --text-main: #e5e7eb;
+        --text-muted: #9ca3af;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: radial-gradient(circle at top, #1e293b 0%, var(--page-bg) 55%);
+        color: var(--text-main);
+      }
+
+      .wrap {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 30px;
+      }
+
+      .sub {
+        margin: 0 0 24px;
+        color: var(--text-muted);
+        max-width: 900px;
+        line-height: 1.5;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 16px;
+      }
+
+      .card {
+        background: linear-gradient(170deg, #111827, #0b1220);
+        border: 1px solid var(--card-border);
+        border-radius: 14px;
+        padding: 14px;
+      }
+
+      .card h2 {
+        margin: 0 0 6px;
+        font-size: 16px;
+      }
+
+      .desc {
+        margin: 0 0 10px;
+        color: var(--text-muted);
+        font-size: 13px;
+        line-height: 1.4;
+        min-height: 36px;
+      }
+
+      .lcd-shell {
+        width: 170px;
+        height: 320px;
+        margin: 0 auto;
+        border-radius: 20px;
+        border: 6px solid #111111;
+        padding: 10px;
+        background: #080808;
+      }
+
+      .lcd {
+        width: 100%;
+        height: 100%;
+        border-radius: 12px;
+        padding: 10px;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .tiny {
+        font-size: 11px;
+      }
+
+      .line {
+        margin-bottom: 6px;
+      }
+
+      .pill {
+        display: inline-block;
+        padding: 3px 8px;
+        border-radius: 999px;
+        font-size: 11px;
+        margin-right: 6px;
+      }
+
+      .bar {
+        height: 8px;
+        border-radius: 999px;
+        margin: 8px 0;
+      }
+
+      .section-title {
+        margin: 34px 0 8px;
+        font-size: 22px;
+      }
+
+      .section-sub {
+        margin: 0 0 18px;
+        color: var(--text-muted);
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      .lcd-shell-land {
+        width: 320px;
+        height: 170px;
+        margin: 0 auto;
+        border-radius: 20px;
+        border: 6px solid #111111;
+        padding: 10px;
+        background: #080808;
+      }
+
+      .lcd-land {
+        width: 100%;
+        height: 100%;
+        border-radius: 12px;
+        padding: 10px;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .land-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+        gap: 16px;
+      }
+
+      .carousel-hint {
+        position: absolute;
+        left: 10px;
+        right: 10px;
+        bottom: 8px;
+        font-size: 11px;
+        color: rgba(255, 255, 255, 0.75);
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .hdr {
+        font-size: 12px;
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+
+      .kpi {
+        font-size: 28px;
+        font-weight: 700;
+        line-height: 1;
+        margin: 8px 0;
+      }
+
+      .micro {
+        font-size: 10px;
+        opacity: 0.85;
+      }
+
+      .two-col {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+
+      .box {
+        border-radius: 8px;
+        padding: 6px;
+      }
+
+      .stack > div {
+        margin-bottom: 6px;
+      }
+
+      .timeline {
+        border-left: 2px solid rgba(255, 255, 255, 0.35);
+        padding-left: 8px;
+      }
+
+      .timeline div {
+        margin: 4px 0;
+        font-size: 11px;
+      }
+
+      .table {
+        font-size: 10px;
+      }
+
+      .row {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 4px;
+        margin-bottom: 4px;
+      }
+
+      .spark {
+        height: 26px;
+        border-radius: 6px;
+        margin: 8px 0;
+      }
+
+      .radar {
+        width: 82px;
+        height: 82px;
+        border-radius: 50%;
+        margin: 8px auto;
+        border: 2px solid rgba(255, 255, 255, 0.4);
+        position: relative;
+      }
+
+      .radar::before,
+      .radar::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        background: rgba(255, 255, 255, 0.35);
+      }
+
+      .radar::before {
+        width: 2px;
+        height: 82px;
+        transform: translate(-50%, -50%);
+      }
+
+      .radar::after {
+        width: 82px;
+        height: 2px;
+        transform: translate(-50%, -50%);
+      }
+
+      .map {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 4px;
+      }
+
+      .map span {
+        height: 22px;
+        border-radius: 4px;
+        display: block;
+      }
+
+      .ticker {
+        white-space: nowrap;
+        overflow: hidden;
+        font-size: 11px;
+        padding: 4px 0;
+      }
+
+      .divider {
+        height: 1px;
+        background: rgba(255, 255, 255, 0.3);
+        margin: 8px 0;
+      }
+
+      .opt1 {
+        background: #07182b;
+        color: #dbeafe;
+      }
+      .opt1 .pill {
+        background: #0ea5e9;
+        color: #082f49;
+      }
+      .opt1 .bar {
+        background: linear-gradient(90deg, #22d3ee 70%, #164e63 70%);
+      }
+      .opt1 .btn {
+        background: #0b3b5a;
+      }
+
+      .opt2 {
+        background: #1a1a1a;
+        color: #f7f7f7;
+      }
+      .opt2 .pill {
+        background: #10b981;
+        color: #052e16;
+      }
+      .opt2 .bar {
+        background: linear-gradient(90deg, #34d399 42%, #374151 42%);
+      }
+      .opt2 .btn {
+        background: #2a2a2a;
+      }
+
+      .opt3 {
+        background: #fff7ed;
+        color: #7c2d12;
+      }
+      .opt3 .pill {
+        background: #fb923c;
+        color: #431407;
+      }
+      .opt3 .bar {
+        background: linear-gradient(90deg, #f97316 58%, #fed7aa 58%);
+      }
+      .opt3 .btn {
+        background: #ffedd5;
+      }
+
+      .opt4 {
+        background: #111827;
+        color: #c7d2fe;
+      }
+      .opt4 .pill {
+        background: #6366f1;
+      }
+      .opt4 .bar {
+        background: linear-gradient(90deg, #818cf8 80%, #374151 80%);
+      }
+      .opt4 .btn {
+        background: #1f2937;
+      }
+
+      .opt5 {
+        background: #052e2b;
+        color: #ccfbf1;
+      }
+      .opt5 .pill {
+        background: #2dd4bf;
+        color: #042f2e;
+      }
+      .opt5 .bar {
+        background: linear-gradient(90deg, #5eead4 35%, #115e59 35%);
+      }
+      .opt5 .btn {
+        background: #0f766e;
+      }
+
+      .opt6 {
+        background: #f9fafb;
+        color: #111827;
+      }
+      .opt6 .pill {
+        background: #111827;
+        color: #f9fafb;
+      }
+      .opt6 .bar {
+        background: linear-gradient(90deg, #4b5563 50%, #e5e7eb 50%);
+      }
+      .opt6 .btn {
+        background: #e5e7eb;
+      }
+
+      .opt7 {
+        background: #2e1065;
+        color: #f3e8ff;
+      }
+      .opt7 .pill {
+        background: #c084fc;
+        color: #3b0764;
+      }
+      .opt7 .bar {
+        background: linear-gradient(90deg, #d8b4fe 63%, #581c87 63%);
+      }
+      .opt7 .btn {
+        background: #6b21a8;
+      }
+
+      .opt8 {
+        background: #0a0f1b;
+        color: #d1d5db;
+      }
+      .opt8 .pill {
+        background: #f43f5e;
+      }
+      .opt8 .bar {
+        background: linear-gradient(90deg, #fb7185 26%, #374151 26%);
+      }
+      .opt8 .btn {
+        background: #1f2937;
+      }
+
+      .opt9 {
+        background: #ecfccb;
+        color: #1a2e05;
+      }
+      .opt9 .pill {
+        background: #84cc16;
+        color: #365314;
+      }
+      .opt9 .bar {
+        background: linear-gradient(90deg, #a3e635 77%, #d9f99d 77%);
+      }
+      .opt9 .btn {
+        background: #d9f99d;
+      }
+
+      .opt10 {
+        background: #451a03;
+        color: #ffedd5;
+      }
+      .opt10 .pill {
+        background: #f59e0b;
+        color: #451a03;
+      }
+      .opt10 .bar {
+        background: linear-gradient(90deg, #fbbf24 47%, #92400e 47%);
+      }
+      .opt10 .btn {
+        background: #78350f;
+      }
+
+      .landA {
+        background: #10243a;
+        color: #dbeafe;
+      }
+      .landB {
+        background: #151515;
+        color: #f3f4f6;
+      }
+      .landC {
+        background: #2c1508;
+        color: #ffedd5;
+      }
+      .landD {
+        background: #1c1937;
+        color: #ddd6fe;
+      }
+      .landE {
+        background: #053332;
+        color: #ccfbf1;
+      }
+      .landF {
+        background: #f3f4f6;
+        color: #111827;
+      }
+      .landG {
+        background: #39125b;
+        color: #f3e8ff;
+      }
+      .landH {
+        background: #0e1118;
+        color: #d1d5db;
+      }
+      .landI {
+        background: #d9f99d;
+        color: #1f2937;
+      }
+      .landJ {
+        background: #4a230c;
+        color: #ffedd5;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>1.9" LCD Distinct Layout Test Page</h1>
+      <p class="sub">
+        This page is now modeled for display-only modules. The 1.9" slave modules and master module are
+        non-touch and no-button, so views should auto-rotate as a carousel. The keypad unit is the only
+        interactive device and drives view/menu changes through keypresses and combos.
+      </p>
+
+      <h2 class="section-title">Portrait Concepts (10 Distinct Structures)</h2>
+      <p class="section-sub">
+        These ten are intentionally different in layout structure, not just color.
+      </p>
+      <section class="grid">
+        <article class="card">
+          <h2>Option 01 - Hero KPI</h2>
+          <p class="desc">Single big number first, then supporting health metrics.</p>
+          <div class="lcd-shell"><div class="lcd opt1"><div class="hdr">SYSTEM HEALTH</div><div class="kpi">98%</div><div class="micro">All partitions secure</div><div class="spark" style="background:linear-gradient(90deg,#22d3ee 78%,#164e63 78%);"></div><div class="line tiny">Battery 96% | Bus 12.1V</div><div class="carousel-hint"><span>View 1/8</span><span>Auto 4s</span></div></div></div>
+        </article>
+
+        <article class="card">
+          <h2>Option 02 - Split Summary</h2>
+          <p class="desc">Two-column split: left = state, right = communication stats.</p>
+          <div class="lcd-shell"><div class="lcd opt2"><div class="hdr">READY STATE</div><div class="two-col"><div class="box" style="background:#232323;"><div class="micro">Zones</div><div class="kpi" style="font-size:22px;">24</div></div><div class="box" style="background:#2a2a2a;"><div class="micro">RSSI</div><div class="kpi" style="font-size:22px;">-68</div></div></div><div class="divider"></div><div class="line tiny">No active alarms</div><div class="carousel-hint"><span>View 2/8</span><span>Auto 4s</span></div></div></div>
+        </article>
+
+        <article class="card">
+          <h2>Option 03 - Timeline Feed</h2>
+          <p class="desc">Vertical event timeline for chronological incident tracking.</p>
+          <div class="lcd-shell"><div class="lcd opt3"><div class="hdr">EVENT TIMELINE</div><div class="timeline"><div>20:23 Door A opened</div><div>20:24 User 204 ack</div><div>20:25 Door A closed</div><div>20:26 Re-armed stay</div></div><div class="carousel-hint"><span>View 3/8</span><span>Auto 4s</span></div></div></div>
+        </article>
+
+        <article class="card">
+          <h2>Option 04 - Zone Map Grid</h2>
+          <p class="desc">3x3 zone heat map emphasizing geographic awareness.</p>
+          <div class="lcd-shell"><div class="lcd opt4"><div class="hdr">ZONE MAP</div><div class="map"><span style="background:#4338ca;"></span><span style="background:#6366f1;"></span><span style="background:#3730a3;"></span><span style="background:#1d4ed8;"></span><span style="background:#ef4444;"></span><span style="background:#1d4ed8;"></span><span style="background:#312e81;"></span><span style="background:#6366f1;"></span><span style="background:#312e81;"></span></div><div class="line tiny">Center zone fault highlighted</div><div class="carousel-hint"><span>View 4/8</span><span>Auto 4s</span></div></div></div>
+        </article>
+
+        <article class="card">
+          <h2>Option 05 - Radar Monitor</h2>
+          <p class="desc">Centered radar motif for motion/perimeter sweep state.</p>
+          <div class="lcd-shell"><div class="lcd opt5"><div class="hdr">PERIMETER SWEEP</div><div class="radar"></div><div class="line tiny">Sweep cycle 3.2s | 2 sectors active</div><div class="carousel-hint"><span>View 5/8</span><span>Auto 4s</span></div></div></div>
+        </article>
+
+        <article class="card">
+          <h2>Option 06 - Compact Table</h2>
+          <p class="desc">Tabular diagnostic page for service and commissioning loops.</p>
+          <div class="lcd-shell"><div class="lcd opt6"><div class="hdr">DIAGNOSTICS</div><div class="table"><div class="row"><strong>Bus</strong><strong>Val</strong><strong>State</strong></div><div class="row"><span>CAN</span><span>1.0</span><span>OK</span></div><div class="row"><span>RF</span><span>-66</span><span>OK</span></div><div class="row"><span>PSU</span><span>12.1</span><span>OK</span></div><div class="row"><span>TMP</span><span>31C</span><span>WARN</span></div></div><div class="carousel-hint"><span>View 6/8</span><span>Auto 4s</span></div></div></div>
+        </article>
+
+        <article class="card">
+          <h2>Option 07 - Message Queue</h2>
+          <p class="desc">Inbox-style stack for pending notifications and acknowledgements.</p>
+          <div class="lcd-shell"><div class="lcd opt7"><div class="hdr">MESSAGE QUEUE</div><div class="stack"><div class="box" style="background:#6b21a8;">[1] Tamper cleared</div><div class="box" style="background:#7e22ce;">[2] Low battery node 3</div><div class="box" style="background:#9333ea;">[3] Test due Friday</div></div><div class="carousel-hint"><span>View 7/8</span><span>Auto 4s</span></div></div></div>
+        </article>
+
+        <article class="card">
+          <h2>Option 08 - Alert Countdown</h2>
+          <p class="desc">Urgency-first design with dominant countdown timer.</p>
+          <div class="lcd-shell"><div class="lcd opt8"><div class="hdr">CRITICAL ALERT</div><div class="kpi" style="font-size:36px;color:#fb7185;">00:20</div><div class="line">Zone 04 motion</div><div class="bar" style="background:linear-gradient(90deg,#fb7185 66%,#374151 66%);"></div><div class="carousel-hint"><span>View 8/8</span><span>Auto 4s</span></div></div></div>
+        </article>
+
+        <article class="card">
+          <h2>Option 09 - Dual Gauge</h2>
+          <p class="desc">Two stacked utilization bars for battery/load monitoring.</p>
+          <div class="lcd-shell"><div class="lcd opt9"><div class="hdr">POWER PROFILE</div><div class="micro">Battery</div><div class="bar" style="background:linear-gradient(90deg,#84cc16 77%,#bef264 77%);"></div><div class="micro">Load</div><div class="bar" style="background:linear-gradient(90deg,#65a30d 34%,#d9f99d 34%);"></div><div class="line tiny">Runtime est. 5h 42m</div><div class="carousel-hint"><span>View 1/5</span><span>Auto 5s</span></div></div></div>
+        </article>
+
+        <article class="card">
+          <h2>Option 10 - Legacy Character Block</h2>
+          <p class="desc">Retro monospace block for classic panel feel on modern LCD.</p>
+          <div class="lcd-shell"><div class="lcd opt10" style="font-family:'Courier New',monospace;"><div class="line">SYS: ARMED_STAY</div><div class="line">BYP: KIT, STORE</div><div class="line">EXIT: 00:47</div><div class="line">PWR: NORMAL</div><div class="line">BUS: ONLINE</div><div class="carousel-hint"><span>View 2/5</span><span>Auto 5s</span></div></div></div>
+        </article>
+      </section>
+
+      <h2 class="section-title">Horizontal / Rotated Concepts (10 Additional)</h2>
+      <p class="section-sub">
+        Ten additional landscape layouts, each with a different information pattern.
+      </p>
+      <section class="land-grid">
+        <article class="card">
+          <h2>Option 11 - Header + Metrics Rail</h2>
+          <p class="desc">Top status bar with a middle rail of compact KPIs.</p>
+          <div class="lcd-shell-land"><div class="lcd-land landA"><div class="hdr">SAFE | PARTITION A</div><div class="two-col"><div class="box" style="background:#1d4ed8;">Temp 24C</div><div class="box" style="background:#1e3a8a;">Hum 56%</div></div><div class="spark" style="background:linear-gradient(90deg,#60a5fa 62%,#1e3a8a 62%);"></div><div class="carousel-hint"><span>Landscape 1/10</span><span>Rotate 6s</span></div></div></div>
+        </article>
+        <article class="card">
+          <h2>Option 12 - Pure Ticker</h2>
+          <p class="desc">Scrolling-tape style feed centered on message continuity.</p>
+          <div class="lcd-shell-land"><div class="lcd-land landB"><div class="hdr">EVENT BUS</div><div class="ticker">20:22 Door A closed | 20:23 User 204 ack | 20:24 Garage bypass removed | 20:25 System armed away</div><div class="divider"></div><div class="micro">Severity filter: ALL</div><div class="carousel-hint"><span>Landscape 2/10</span><span>Rotate 6s</span></div></div></div>
+        </article>
+        <article class="card">
+          <h2>Option 13 - Banner + Side Clock</h2>
+          <p class="desc">Full-width banner with dedicated right-side countdown block.</p>
+          <div class="lcd-shell-land"><div class="lcd-land landC"><div class="two-col" style="grid-template-columns:2fr 1fr;"><div><div class="box" style="background:#b45309;">WARNING: GARAGE WINDOW</div><div class="micro">Camera linked, siren pending</div></div><div class="box" style="background:#78350f;text-align:center;"><div class="micro">COUNT</div><div class="kpi" style="font-size:24px;">00:32</div></div></div><div class="carousel-hint"><span>Landscape 3/10</span><span>Rotate 6s</span></div></div></div>
+        </article>
+        <article class="card">
+          <h2>Option 14 - Dense Diagnostic Table</h2>
+          <p class="desc">Multi-row horizontal diagnostics for technician pass-through.</p>
+          <div class="lcd-shell-land"><div class="lcd-land landD"><div class="hdr">TECH DIAG</div><div class="table"><div class="row"><strong>Link</strong><strong>Val</strong><strong>State</strong></div><div class="row"><span>CAN</span><span>1Mbps</span><span>OK</span></div><div class="row"><span>RF</span><span>-61dBm</span><span>OK</span></div><div class="row"><span>PSU</span><span>12.1V</span><span>OK</span></div></div><div class="carousel-hint"><span>Landscape 4/10</span><span>Rotate 6s</span></div></div></div>
+        </article>
+        <article class="card">
+          <h2>Option 15 - Sensor Treemap</h2>
+          <p class="desc">Block-area layout showing category weight visually.</p>
+          <div class="lcd-shell-land"><div class="lcd-land landE"><div class="hdr">SENSOR WEIGHT</div><div class="two-col"><div class="box" style="background:#0f766e;height:58px;">Motion 10</div><div class="stack"><div class="box" style="background:#115e59;">Door 8</div><div class="box" style="background:#134e4a;">Smoke 6</div></div></div><div class="carousel-hint"><span>Landscape 5/10</span><span>Rotate 6s</span></div></div></div>
+        </article>
+        <article class="card">
+          <h2>Option 16 - Checklist Page</h2>
+          <p class="desc">Task-check style for commissioning and site handover.</p>
+          <div class="lcd-shell-land"><div class="lcd-land landF"><div class="hdr">COMMISSION CHECK</div><div class="line">[x] Bus linked</div><div class="line">[x] Backup test</div><div class="line">[ ] Fire loop verify</div><div class="carousel-hint"><span>Landscape 6/10</span><span>Rotate 6s</span></div></div></div>
+        </article>
+        <article class="card">
+          <h2>Option 17 - Card Stack Banner</h2>
+          <p class="desc">Layered card strips with priority ordering.</p>
+          <div class="lcd-shell-land"><div class="lcd-land landG"><div class="box" style="background:#7e22ce;">PRIMARY: ARMED AWAY</div><div class="box" style="background:#9333ea;">SECONDARY: PATROL 22:00</div><div class="box" style="background:#a855f7;">INFO: No pending faults</div><div class="carousel-hint"><span>Landscape 7/10</span><span>Rotate 6s</span></div></div></div>
+        </article>
+        <article class="card">
+          <h2>Option 18 - Night Minimal Dot</h2>
+          <p class="desc">Minimal dark layout with tiny status beacons and little text.</p>
+          <div class="lcd-shell-land"><div class="lcd-land landH"><div class="hdr">NIGHT / QUIET</div><div class="line"><span class="pill" style="background:#16a34a;">Zone A</span><span class="pill" style="background:#16a34a;">Zone B</span><span class="pill" style="background:#ef4444;">Zone C</span></div><div class="micro">Only critical alarms interrupt loop</div><div class="carousel-hint"><span>Landscape 8/10</span><span>Rotate 6s</span></div></div></div>
+        </article>
+        <article class="card">
+          <h2>Option 19 - Energy Big Digit</h2>
+          <p class="desc">Dominant battery percentage with secondary runtime text.</p>
+          <div class="lcd-shell-land"><div class="lcd-land landI"><div class="hdr">ENERGY STATUS</div><div class="kpi" style="color:#3f6212;">77%</div><div class="line">Runtime estimate 5h 42m</div><div class="carousel-hint"><span>Landscape 9/10</span><span>Rotate 6s</span></div></div></div>
+        </article>
+        <article class="card">
+          <h2>Option 20 - Legacy Console Log</h2>
+          <p class="desc">Old-school terminal log style in a horizontal frame.</p>
+          <div class="lcd-shell-land"><div class="lcd-land landJ" style="font-family:'Courier New',monospace;"><div>> boot ok</div><div>> arm_stay active</div><div>> bypass kitchen,store</div><div>> exit t-32s</div><div class="carousel-hint"><span>Landscape 10/10</span><span>Rotate 6s</span></div></div></div>
+        </article>
+      </section>
+    </div>
+  </body>
+</html>

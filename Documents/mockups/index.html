@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alarm panel display mockups</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Alarm panel display mockups</h1>
+      <p>
+        Low-cost character LCDs (display-only remotes), 128×64 ST7920 graphic
+        (basic+), separate 1.8″ ST7735, 1.9″ IPS, and 2.8″ IPS TFT master/config
+        screens, plus DWIN cap-touch layouts (2.8″ and 3.5″). Choose a mode and
+        scenario to refresh all panels.
+      </p>
+    </header>
+
+    <div class="controls">
+      <label for="mode">Mode</label>
+      <select id="mode" aria-label="Display mode"></select>
+      <label for="scenario">Scenario</label>
+      <select id="scenario" aria-label="Display scenario"></select>
+    </div>
+
+    <div class="mockup-grid">
+      <section class="mockup-card">
+        <h2>16×2 I2C (HD44780 + expander)</h2>
+        <p class="role">Lowest-cost remote annunciator — minimal text</p>
+        <div class="lcd-bezel">
+          <pre id="lcd-16x2" class="lcd-matrix cols-16" style="--rows: 2"></pre>
+        </div>
+      </section>
+
+      <section class="mockup-card">
+        <h2>16×4 I2C</h2>
+        <p class="role">Low-cost remote — more context per screen</p>
+        <div class="lcd-bezel">
+          <pre id="lcd-16x4" class="lcd-matrix cols-16" style="--rows: 4"></pre>
+        </div>
+      </section>
+
+      <section class="mockup-card">
+        <h2>20×4 I2C</h2>
+        <p class="role">Preferred low-cost remote — fuller lines, less truncation</p>
+        <div class="lcd-bezel">
+          <pre id="lcd-20x4" class="lcd-matrix cols-20" style="--rows: 4"></pre>
+        </div>
+      </section>
+
+      <section class="mockup-card">
+        <h2>128×64 ST7920 (“12864”)</h2>
+        <p class="role">
+          Basic+ monochrome — white on blue (e.g. 12864-WH-33V); scaled 2× (128×64
+          logical)
+        </p>
+        <div class="st7920-frame">
+          <div id="glcd-st7920" class="st7920-screen"></div>
+        </div>
+      </section>
+
+      <section class="mockup-card">
+        <h2>ST7735 · 1.8″ (128×160)</h2>
+        <p class="role">Master or config node with keypad — compact portrait color UI</p>
+        <div class="tft-frame tft-frame--18">
+          <div id="tft-st7735" class="tft-screen"></div>
+        </div>
+      </section>
+
+      <section class="mockup-card">
+        <h2>IPS TFT · 1.9″ (170×320)</h2>
+        <p class="role">Master or config node with keypad — portrait color UI (scaled mock)</p>
+        <div class="tft-frame tft-frame--19">
+          <div id="tft-ips19" class="tft-screen"></div>
+        </div>
+      </section>
+
+      <section class="mockup-card">
+        <h2>IPS TFT · 2.8″ (240×320)</h2>
+        <p class="role">Separate SPI TFT option — larger portrait UI (scaled mock)</p>
+        <div class="tft-frame tft-frame--28ips">
+          <div id="tft-ips28" class="tft-screen"></div>
+        </div>
+      </section>
+
+      <section class="mockup-card full-width">
+        <h2>DWIN DMG32240C028_03W · 2.8″ cap touch</h2>
+        <p class="role">Premier — 320×240 logical, on-screen controls (scaled mock)</p>
+        <div class="dwin-frame dwin-frame--28">
+          <div id="dwin-screen-28" class="dwin-screen"></div>
+        </div>
+      </section>
+
+      <section class="mockup-card full-width">
+        <h2>DWIN DMG48320C035_03W · 3.5″ cap touch</h2>
+        <p class="role">Premier — 480×320 logical, larger touch targets (scaled mock)</p>
+        <div class="dwin-frame dwin-frame--35">
+          <div id="dwin-screen-35" class="dwin-screen"></div>
+        </div>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
