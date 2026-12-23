@@ -1,0 +1,1115 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c8bed3f2-102b-4a88-891d-702dfe8b4a1f")
+	(paper "A4")
+	(lib_symbols
+		(symbol "EasyEDA:DP83825IRMQR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 34.29 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DP83825IRMQR"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "EasyEDA:HVQFN-24_L3.0-W3.0-P0.40-TL-EP1.9"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C783599.pdf"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TI(德州仪器)"
+				(at 0 -27.94 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "DP83825IRMQR"
+				(at 0 -30.48 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C783599"
+				(at 0 -33.02 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Ethernet ICs"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DP83825IRMQR_0_1"
+				(rectangle
+					(start -12.7 33.02)
+					(end 12.7 -17.78)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 12.7 0)
+					(length 2.54)
+					(name "TX_EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 12.7 180)
+					(length 2.54)
+					(name "50MHzOut/LED2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 -5.08 0)
+					(length 2.54)
+					(name "INTR/PWRDN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 15.24 180)
+					(length 2.54)
+					(name "LED0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 -7.62 0)
+					(length 2.54)
+					(name "RST_N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 30.48 0)
+					(length 2.54)
+					(name "VDDA3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 30.48 180)
+					(length 2.54)
+					(name "RD_M"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 27.94 180)
+					(length 2.54)
+					(name "RD_P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 -15.24 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 22.86 180)
+					(length 2.54)
+					(name "TD_M"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 20.32 180)
+					(length 2.54)
+					(name "TD_P"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 -12.7 0)
+					(length 2.54)
+					(name "XO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 -15.24 0)
+					(length 2.54)
+					(name "XI/50MHzin"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 -2.54 180)
+					(length 2.54)
+					(name "RBIAS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 -2.54 0)
+					(length 2.54)
+					(name "MDIO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 0 0)
+					(length 2.54)
+					(name "MDC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 17.78 0)
+					(length 2.54)
+					(name "RX_D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 20.32 0)
+					(length 2.54)
+					(name "RX_D0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 27.94 0)
+					(length 2.54)
+					(name "VDDIO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 2.54 0)
+					(length 2.54)
+					(name "CRS_DV"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 -12.7 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 22.86 0)
+					(length 2.54)
+					(name "RX_ER"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 7.62 0)
+					(length 2.54)
+					(name "TX_D0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -15.24 10.16 0)
+					(length 2.54)
+					(name "TX_D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 15.24 -10.16 180)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(wire
+		(pts
+			(xy 177.8 83.82) (xy 154.94 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "113e61d6-4e94-4bf0-9bf9-508018a5a210")
+	)
+	(wire
+		(pts
+			(xy 177.8 76.2) (xy 154.94 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ca24efb-b83a-462d-9c22-5e7de328ec44")
+	)
+	(wire
+		(pts
+			(xy 101.6 104.14) (xy 124.46 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "352f3f0b-fd94-419d-abb2-ebca02262cb7")
+	)
+	(wire
+		(pts
+			(xy 177.8 68.58) (xy 154.94 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a7aaff7-b14d-4ef6-98cb-9a070a20551e")
+	)
+	(wire
+		(pts
+			(xy 101.6 91.44) (xy 124.46 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e445744-6cc0-48d3-8be1-e6635ff03f5f")
+	)
+	(wire
+		(pts
+			(xy 101.6 76.2) (xy 124.46 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7da2fe43-7ce5-4aae-bffd-381c2447ae90")
+	)
+	(wire
+		(pts
+			(xy 101.6 101.6) (xy 124.46 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88f8cb48-e33a-4995-9529-d11f49801810")
+	)
+	(wire
+		(pts
+			(xy 101.6 96.52) (xy 124.46 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89322d59-ff32-4759-8d6c-a5802cb57b6a")
+	)
+	(wire
+		(pts
+			(xy 177.8 71.12) (xy 154.94 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e27e252-4d36-4faf-a098-2182b1fe8d90")
+	)
+	(wire
+		(pts
+			(xy 101.6 78.74) (xy 124.46 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4ccbc72-874d-4405-af0e-a222e383762f")
+	)
+	(wire
+		(pts
+			(xy 101.6 99.06) (xy 124.46 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aada1402-f242-4f5a-9b2c-41ff1e631ec7")
+	)
+	(wire
+		(pts
+			(xy 101.6 106.68) (xy 124.46 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be41b38f-785a-4c56-be5d-5c098ee77767")
+	)
+	(wire
+		(pts
+			(xy 101.6 88.9) (xy 124.46 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c847b69f-11ad-4079-b84a-9fac31892ff9")
+	)
+	(wire
+		(pts
+			(xy 177.8 86.36) (xy 154.94 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0f1fabb-4c0a-4787-a690-5f2512299514")
+	)
+	(wire
+		(pts
+			(xy 177.8 78.74) (xy 154.94 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d558221e-fe80-450b-972b-d186ac7ee1b8")
+	)
+	(wire
+		(pts
+			(xy 101.6 86.36) (xy 124.46 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc051722-c2dc-4562-91d9-4e1b28aba2c5")
+	)
+	(wire
+		(pts
+			(xy 101.6 81.28) (xy 124.46 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6d00785-b37d-4bc5-80e9-88e38bef6692")
+	)
+	(hierarchical_label "ETH_RX_P"
+		(shape output)
+		(at 177.8 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "06aa19cb-765d-42b7-9864-15de3836a8b3")
+	)
+	(hierarchical_label "ETH_MDC"
+		(shape bidirectional)
+		(at 101.6 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "332b70e4-f4f4-4901-90b7-2108087d8ee3")
+	)
+	(hierarchical_label "ETH_TX_D1"
+		(shape input)
+		(at 101.6 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "36866299-cb89-4e33-abc8-71fe1a930166")
+	)
+	(hierarchical_label "ETH_TX_N"
+		(shape input)
+		(at 177.8 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4c2aa3b8-94c0-404a-97b7-b016746ae0c5")
+	)
+	(hierarchical_label "ETH_RX_N"
+		(shape output)
+		(at 177.8 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "53c87505-ff1d-46c9-93da-ab525879528f")
+	)
+	(hierarchical_label "ETH_MDIO"
+		(shape bidirectional)
+		(at 101.6 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7c824aab-32c3-4e5c-b472-788934d35581")
+	)
+	(hierarchical_label "ETH_INTR"
+		(shape bidirectional)
+		(at 101.6 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7d737423-db41-4318-8afd-fa19796bafca")
+	)
+	(hierarchical_label "ETH_RX_ER"
+		(shape output)
+		(at 101.6 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "84ec9712-e397-4bab-ad07-a53b30b5e042")
+	)
+	(hierarchical_label "ETH_RST"
+		(shape bidirectional)
+		(at 101.6 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8528427a-c9e3-4316-b49c-f12caf8927cb")
+	)
+	(hierarchical_label "ETH_LED0"
+		(shape output)
+		(at 177.8 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8ecebdbc-a5ff-4d83-a679-bcb9d2811ce2")
+	)
+	(hierarchical_label "ETH_RX_D0"
+		(shape output)
+		(at 101.6 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "af7a0174-d18d-466a-b90e-c9c48d2a8797")
+	)
+	(hierarchical_label "ETH_TX_P"
+		(shape input)
+		(at 177.8 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b6f89350-b91b-49ab-ad15-1b887f9e73a3")
+	)
+	(hierarchical_label "ETH_TX_EN"
+		(shape input)
+		(at 101.6 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ba33dbf9-9773-4fe3-bd7d-146492fd9de4")
+	)
+	(hierarchical_label "ETH_RX_D1"
+		(shape output)
+		(at 101.6 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c0cbc188-8899-4021-b4f8-5f4598ea2651")
+	)
+	(hierarchical_label "ETH_CRS_DV"
+		(shape bidirectional)
+		(at 101.6 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "db877dea-222c-45af-b0a7-11f7304c211b")
+	)
+	(hierarchical_label "ETH_TX_D0"
+		(shape input)
+		(at 101.6 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eba725d5-afd8-4b9b-b450-e90b475bc766")
+	)
+	(hierarchical_label "ETH_CLKOUT"
+		(shape output)
+		(at 177.8 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f8b3eda3-be9b-4f47-a1f1-71b9fc518ebb")
+	)
+	(symbol
+		(lib_id "EasyEDA:DP83825IRMQR")
+		(at 139.7 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e8e11d8b-d9cd-4c7d-9bd5-c306b4685148")
+		(property "Reference" "U5"
+			(at 139.7 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DP83825IRMQR"
+			(at 139.7 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:HVQFN-24_L3.0-W3.0-P0.40-TL-EP1.9"
+			(at 139.7 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C783599.pdf"
+			(at 139.7 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TI(德州仪器)"
+			(at 139.7 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DP83825IRMQR"
+			(at 139.7 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C783599"
+			(at 139.7 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "22"
+			(uuid "9f58c89e-52b2-459e-986b-95e261cdd6be")
+		)
+		(pin "12"
+			(uuid "a3076fc9-a050-4381-8374-7d29c78252dd")
+		)
+		(pin "10"
+			(uuid "c06e11f5-8ede-4674-a6d4-12943932b25c")
+		)
+		(pin "3"
+			(uuid "87ea4c6d-6d24-4242-b582-46a72c447e91")
+		)
+		(pin "6"
+			(uuid "79dc1a99-6ac1-479b-a30e-66089dd1785a")
+		)
+		(pin "7"
+			(uuid "1f4e696a-478f-43da-bf66-6b033855fb80")
+		)
+		(pin "1"
+			(uuid "60140e5f-2200-4c9d-87e4-b82b19cead64")
+		)
+		(pin "13"
+			(uuid "f210e9e8-a4c9-4448-abf1-c7d5b45db42a")
+		)
+		(pin "8"
+			(uuid "8e5b4055-5ad5-4091-864c-f93ef6339078")
+		)
+		(pin "14"
+			(uuid "7f4b6d80-77fe-4e44-b44d-ca6954988bbb")
+		)
+		(pin "16"
+			(uuid "8e7b04c7-cf16-463b-b572-5adcd8154992")
+		)
+		(pin "17"
+			(uuid "ac87993f-7408-4350-a750-7dc6306d7a17")
+		)
+		(pin "5"
+			(uuid "3fdef0ad-27dc-4b86-aa4a-07d5032e547e")
+		)
+		(pin "11"
+			(uuid "a2333121-8cb9-4626-8591-bfb86150f7ad")
+		)
+		(pin "18"
+			(uuid "fb0cf89f-eef5-44d6-b11b-aa75f983ba11")
+		)
+		(pin "20"
+			(uuid "1c111a33-0ff9-4072-b571-3fd0f0ea4582")
+		)
+		(pin "21"
+			(uuid "42c18fb9-2658-4294-9d30-5bd18e05c025")
+		)
+		(pin "25"
+			(uuid "2bc7716a-32af-4a5d-add3-51e2a138859d")
+		)
+		(pin "9"
+			(uuid "cc4f2814-9aae-4979-82d0-1595bcebaff8")
+		)
+		(pin "4"
+			(uuid "296fb29d-8345-4454-a9e5-a678d7592b77")
+		)
+		(pin "2"
+			(uuid "ffe57ee6-0b1a-482d-b044-d7533a26a9f5")
+		)
+		(pin "15"
+			(uuid "28984b24-08d7-47c1-abd2-542a85ba49b6")
+		)
+		(pin "19"
+			(uuid "6aae5d24-6459-43fa-864a-c2968e7fde5c")
+		)
+		(pin "23"
+			(uuid "d1fc8332-fa50-449b-a7c8-68b6bfe95235")
+		)
+		(pin "24"
+			(uuid "6e9942fb-2aa3-4cce-bb2e-d2c72572172e")
+		)
+		(instances
+			(project "SH001"
+				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/2e8eff3f-3fbb-46c9-a53e-39042e88d175/096d77dd-54bc-43f8-bc91-d071765fd2b0"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
