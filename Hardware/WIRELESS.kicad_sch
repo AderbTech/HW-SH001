@@ -1026,7 +1026,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0bbed9cd-053a-4f00-9122-ce91858a05cd")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR0100"
 			(at 154.94 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -1084,9 +1084,9 @@
 			(uuid "099e53d4-9de8-498c-83c5-f1ff47b6b2ec")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/cc1cfcff-dd8f-429f-93da-132fa46b79ff"
-					(reference "#PWR077")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -1103,7 +1103,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42c49b97-8894-4446-a188-ce518941e5b7")
-		(property "Reference" "F12"
+		(property "Reference" "F13"
 			(at 157.48 66.675 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1177,9 +1177,9 @@
 			(uuid "6279f729-d7e5-41b1-8a1f-60a47c605779")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/cc1cfcff-dd8f-429f-93da-132fa46b79ff"
-					(reference "F12")
+					(reference "F13")
 					(unit 1)
 				)
 			)
@@ -1197,7 +1197,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "457d6abf-ded1-4b97-b386-d28a2c231c7e")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR0101"
 			(at 162.56 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -1255,9 +1255,9 @@
 			(uuid "6ceaf304-e682-43dc-b104-57088c00b061")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/cc1cfcff-dd8f-429f-93da-132fa46b79ff"
-					(reference "#PWR063")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -1274,7 +1274,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "483349fc-f3ed-431b-a91d-1e549fe5b98b")
-		(property "Reference" "R117"
+		(property "Reference" "R58"
 			(at 165.1 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1347,9 +1347,9 @@
 			(uuid "0ef7a001-0537-4491-8299-3f9d1050cab7")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/cc1cfcff-dd8f-429f-93da-132fa46b79ff"
-					(reference "R117")
+					(reference "R58")
 					(unit 1)
 				)
 			)
@@ -1366,7 +1366,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7398d2e6-df63-46a4-a016-d911374c0213")
-		(property "Reference" "R118"
+		(property "Reference" "R59"
 			(at 172.72 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1439,9 +1439,9 @@
 			(uuid "250f3162-d6dd-456f-815b-2ef410480af3")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/cc1cfcff-dd8f-429f-93da-132fa46b79ff"
-					(reference "R118")
+					(reference "R59")
 					(unit 1)
 				)
 			)
@@ -1459,7 +1459,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7877b8e7-953c-4f27-af2f-db4217fd82d4")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR0102"
 			(at 170.18 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -1517,9 +1517,9 @@
 			(uuid "a47ccfbf-977c-4f76-ab7d-a83bbecad8d8")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/cc1cfcff-dd8f-429f-93da-132fa46b79ff"
-					(reference "#PWR064")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -1538,7 +1538,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9b71fda-cfec-40b4-9851-736f8708c307")
-		(property "Reference" "#PWR0170"
+		(property "Reference" "#PWR099"
 			(at 154.94 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -1596,9 +1596,9 @@
 			(uuid "98926c27-523e-448f-9c2d-690d514fb845")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/cc1cfcff-dd8f-429f-93da-132fa46b79ff"
-					(reference "#PWR0170")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -1615,7 +1615,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aafe9432-fcd1-4f7d-b475-7b06407969a6")
-		(property "Reference" "J14"
+		(property "Reference" "J12"
 			(at 144.78 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1681,9 +1681,9 @@
 			(uuid "5bbc3487-3b4b-4ddc-a3a7-c6ddd98d77dc")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/cc1cfcff-dd8f-429f-93da-132fa46b79ff"
-					(reference "J14")
+					(reference "J12")
 					(unit 1)
 				)
 			)

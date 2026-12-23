@@ -5,10 +5,9 @@
 	(uuid "565a5224-6efe-468a-a4c0-f37cb783c251")
 	(paper "A4")
 	(lib_symbols
-		(symbol "AderbTech:LCD, ST7735 2.8in SPI"
+		(symbol "AderbTech:LCD, ST7735 3.5in SPI"
 			(pin_names
 				(offset 1.016)
-				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -26,7 +25,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "ST7735 2.8in SPI"
+			(property "Value" "ST7735 3.5in SPI"
 				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -37,349 +36,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "AderbTech:LCD 2.8 INCH SPI HEADER"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590163287393263616"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LCD, ST7735 2.8in SPI_1_1"
-				(rectangle
-					(start 0 1.27)
-					(end 7.62 -21.59)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -2.54 0)
-					(length 3.81)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -5.08 0)
-					(length 3.81)
-					(name "SCL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -7.62 0)
-					(length 3.81)
-					(name "SDA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -10.16 0)
-					(length 3.81)
-					(name "FD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -12.7 0)
-					(length 3.81)
-					(name "DC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -15.24 0)
-					(length 3.81)
-					(name "CS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -17.78 0)
-					(length 3.81)
-					(name "BLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -20.32 0)
-					(length 3.81)
-					(name "BLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "AderbTech:LCD, ST7735 SCREEN 1.9"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "LCD"
-				(at 0 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "ST7735 1.9in SPI"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "AderbTech:LCD 1.8 INCH SPI ST7735"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590163287393263616"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LCD, ST7735 SCREEN 1.9_1_1"
-				(rectangle
-					(start -3.81 5.08)
-					(end 3.81 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "AderbTech:LCD, ST7735 SCREEN 2.8"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "LCD"
-				(at -3.81 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "ST7735 2.8in SPI"
-				(at -3.81 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 0.762 0.762)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "AderbTech:LCD 2.8 INCH SPI ST7735"
+			(property "Footprint" "AderbTech:LCD 3.5 INCH SPI HEADER"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -412,10 +69,187 @@
 					)
 				)
 			)
-			(symbol "LCD, ST7735 SCREEN 2.8_1_1"
+			(property "ki_fp_filters" "AderbTech:LCD{space}3.5{space}INCH{space}SPI{space}HEADER{space}NMH AderbTech:LCD{space}3.5{space}INCH{space}SPI{space}HEADER AderbTech:LCD_3.5_INCH_SPI_HEADER_BMH"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LCD, ST7735 3.5in SPI_0_0"
+				(pin unspecified line
+					(at -2.54 -15.24 0)
+					(length 2.54)
+					(name "BL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -2.54 -7.62 0)
+					(length 2.54)
+					(name "CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -2.54 -12.7 0)
+					(length 2.54)
+					(name "DC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -2.54 -10.16 0)
+					(length 2.54)
+					(name "RES"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -2.54 -5.08 0)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -2.54 -17.78 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LCD, ST7735 3.5in SPI_1_0"
+				(pin unspecified line
+					(at -2.54 -2.54 0)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -2.54 -20.32 0)
+					(length 2.54)
+					(name "SDA-0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LCD, ST7735 3.5in SPI_1_1"
 				(rectangle
-					(start -3.81 5.08)
-					(end 3.81 -5.08)
+					(start 0 1.27)
+					(end 7.62 -21.59)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -1974,8 +1808,8 @@
 		(uuid "00fd3ff5-885e-46af-9413-3b273548133e")
 	)
 	(symbol
-		(lib_id "AderbTech:LCD, ST7735 SCREEN 2.8")
-		(at 218.44 109.22 0)
+		(lib_id "AderbTech:LCD, ST7735 3.5in SPI")
+		(at 198.12 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1984,9 +1818,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "06d16d2e-3bfd-4ac4-95bd-36e142b2c469")
-		(property "Reference" "LCD5"
-			(at 223.52 108.5849 0)
+		(uuid "10b39490-411d-4516-ae5c-b74f89155f8c")
+		(property "Reference" "LCD3"
+			(at 207.01 113.6649 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1996,8 +1830,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ST7735 2.8in SPI"
-			(at 223.52 110.49 0)
+		(property "Value" "ST7735 3.5in SPI"
+			(at 207.01 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2007,8 +1841,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "AderbTech:LCD 2.8 INCH SPI ST7735"
-			(at 218.44 109.22 0)
+		(property "Footprint" "AderbTech:LCD 3.5 INCH SPI HEADER"
+			(at 198.12 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2019,7 +1853,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 109.22 0)
+			(at 198.12 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2030,7 +1864,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 218.44 109.22 0)
+			(at 198.12 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2040,10 +1874,37 @@
 				)
 			)
 		)
+		(pin "9"
+			(uuid "bb31b273-2f57-4be4-b076-124cfdd5535b")
+		)
+		(pin "4"
+			(uuid "f62b49c9-913a-4584-9407-c2cea905fa9f")
+		)
+		(pin "3"
+			(uuid "8b2d2cef-7ecf-408b-83cd-df35bd15860f")
+		)
+		(pin "6"
+			(uuid "7e0feef1-9873-4913-afab-09f90a93923e")
+		)
+		(pin "2"
+			(uuid "b6a13315-cb10-40b0-b7c4-55946552e609")
+		)
+		(pin "8"
+			(uuid "1fd9721d-1fcf-46f5-b32e-d47baf4897ba")
+		)
+		(pin "1"
+			(uuid "0cd1ae52-afcb-4461-815c-65e8d4ed8ef9")
+		)
+		(pin "7"
+			(uuid "a6fe838f-ffd0-42e6-9e53-0ac468139ddc")
+		)
+		(pin "5"
+			(uuid "16a7b801-adec-42ed-8faa-f1b9386cf726")
+		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/ac8de510-279a-4432-8385-d67468d18eae"
-					(reference "LCD5")
+					(reference "LCD3")
 					(unit 1)
 				)
 			)
@@ -2061,7 +1922,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1198a247-c4da-4705-8e66-9f96ea0cce87")
-		(property "Reference" "R65"
+		(property "Reference" "R100"
 			(at 139.7 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2309,9 +2170,9 @@
 			(uuid "2e782ee7-e8d7-48a3-9f8a-ca40844e6208")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/ac8de510-279a-4432-8385-d67468d18eae"
-					(reference "R65")
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -2329,7 +2190,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ebfe405-9bb1-469e-a80c-734ac4147c74")
-		(property "Reference" "R67"
+		(property "Reference" "R99"
 			(at 134.62 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2577,9 +2438,9 @@
 			(uuid "db056a6a-6743-475b-add0-022127bac40c")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/ac8de510-279a-4432-8385-d67468d18eae"
-					(reference "R67")
+					(reference "R99")
 					(unit 1)
 				)
 			)
@@ -2597,7 +2458,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "24c722ca-e4e3-423a-845a-714483788d6a")
-		(property "Reference" "#PWR0130"
+		(property "Reference" "#PWR0156"
 			(at 167.64 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2655,9 +2516,9 @@
 			(uuid "f3ccd571-3f56-4a98-9d0a-c2742d5ffbf3")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/ac8de510-279a-4432-8385-d67468d18eae"
-					(reference "#PWR0130")
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)
@@ -2676,7 +2537,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4a4bd8a5-b0b4-4e70-90c4-1fb1378de70b")
-		(property "Reference" "LCD1"
+		(property "Reference" "LCD2"
 			(at 177.8 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2754,9 +2615,9 @@
 			(uuid "db5ea9fd-4c2c-4a10-a851-61846fd60170")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/ac8de510-279a-4432-8385-d67468d18eae"
-					(reference "LCD1")
+					(reference "LCD2")
 					(unit 1)
 				)
 			)
@@ -2773,7 +2634,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "55ed5de9-fbb7-4200-bafa-7908c785e267")
-		(property "Reference" "R63"
+		(property "Reference" "R98"
 			(at 135.89 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3020,9 +2881,9 @@
 			(uuid "6e1b692e-05c1-4c3a-848d-66e33539658c")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/ac8de510-279a-4432-8385-d67468d18eae"
-					(reference "R63")
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -3040,7 +2901,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65d72020-1096-4f02-b4f5-2e533b455836")
-		(property "Reference" "#PWR0131"
+		(property "Reference" "#PWR0157"
 			(at 167.64 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3098,9 +2959,9 @@
 			(uuid "d0ad2d31-313c-4841-a9e8-3e3afc7e5242")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/ac8de510-279a-4432-8385-d67468d18eae"
-					(reference "#PWR0131")
+					(reference "#PWR0157")
 					(unit 1)
 				)
 			)
@@ -3117,7 +2978,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88782106-1906-4197-93cd-9ea828e939ac")
-		(property "Reference" "R66"
+		(property "Reference" "R101"
 			(at 144.78 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3365,188 +3226,9 @@
 			(uuid "fd4217a4-5517-4930-9cac-855e9097b9a3")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/ac8de510-279a-4432-8385-d67468d18eae"
-					(reference "R66")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "AderbTech:LCD, ST7735 SCREEN 1.9")
-		(at 193.04 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c7c64c50-6e56-4b1f-a66c-fd5f1a5d1c7a")
-		(property "Reference" "LCD4"
-			(at 198.12 92.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ST7735 1.9in SPI"
-			(at 198.12 95.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "AderbTech:LCD 1.9 INCH SPI ST7735"
-			(at 193.04 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590163287393263616"
-			(at 193.04 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 193.04 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "SH002"
-				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/ac8de510-279a-4432-8385-d67468d18eae"
-					(reference "LCD4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "AderbTech:LCD, ST7735 2.8in SPI")
-		(at 190.5 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dbf383ce-c629-45f2-84e9-7afe3c310835")
-		(property "Reference" "LCD3"
-			(at 199.39 118.7449 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ST7735 2.8in SPI"
-			(at 199.39 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "AderbTech:LCD 2.8 INCH SPI HEADER"
-			(at 190.5 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590163287393263616"
-			(at 190.5 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 190.5 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "29ff8a9f-f3e8-487b-8574-d97658888c0f")
-		)
-		(pin "6"
-			(uuid "955f147a-6e30-4f2c-8c21-b80b3c5c53d8")
-		)
-		(pin "2"
-			(uuid "9b0fc368-6722-4188-9112-1d896cb08e87")
-		)
-		(pin "5"
-			(uuid "f08c74e0-62f4-41f5-b0b7-1338f44bfba7")
-		)
-		(pin "1"
-			(uuid "a013a79c-f50e-40e9-8e33-06dfebeab079")
-		)
-		(pin "4"
-			(uuid "a7238585-bc10-4984-a95d-f5ccf560a9d9")
-		)
-		(pin "7"
-			(uuid "75ba4c21-51b6-489b-8734-7330c0c95f58")
-		)
-		(pin "9"
-			(uuid "35675c07-1269-4d4c-aeb2-3682cc7c8e5b")
-		)
-		(pin "8"
-			(uuid "9ac6d4a7-f14f-4649-a40b-dbe5fef9fd9c")
-		)
-		(instances
-			(project "SH002"
-				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/ac8de510-279a-4432-8385-d67468d18eae"
-					(reference "LCD3")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -3564,7 +3246,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed52aca7-97f2-4b8d-9529-8a4ec95305f2")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR0153"
 			(at 137.16 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3622,9 +3304,9 @@
 			(uuid "d50b1c66-a39e-4bbe-a6af-57ea29058430")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/ac8de510-279a-4432-8385-d67468d18eae"
-					(reference "#PWR0102")
+					(reference "#PWR0153")
 					(unit 1)
 				)
 			)
@@ -3641,7 +3323,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc617858-321d-47c1-bd1b-c848d307737b")
-		(property "Reference" "R64"
+		(property "Reference" "R97"
 			(at 135.89 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3888,9 +3570,9 @@
 			(uuid "392f993b-a040-4cbd-8704-f47833fa3277")
 		)
 		(instances
-			(project "SH002"
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/ac8de510-279a-4432-8385-d67468d18eae"
-					(reference "R64")
+					(reference "R97")
 					(unit 1)
 				)
 			)

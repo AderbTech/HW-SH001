@@ -5,323 +5,6 @@
 	(uuid "f3f05606-95b8-4079-adfd-7001ed82ea9e")
 	(paper "A4")
 	(lib_symbols
-		(symbol "PCM_JLCPCB-Resistors:0603,10kΩ"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 1.778 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "10kΩ"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace yes)
-				(effects
-					(font
-						(size 0.8 0.8)
-					)
-				)
-			)
-			(property "Footprint" "PCM_JLCPCB:R_0603"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C25804"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Stock" "51181774"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Price" "0.004USD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Process" "SMT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Minimum Qty" "20"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Attrition Qty" "10"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Class" "Basic Component"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Category" "Resistors,Chip Resistor - Surface Mount"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Part" "0603WAF1002T5E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Resistance" "10kΩ"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Power(Watts)" "100mW"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Type" "Thick Film Resistors"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Overload Voltage (Max)" "75V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Operating Temperature Range" "-55°C~+155°C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Tolerance" "±1%"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Temperature Coefficient" "±100ppm/°C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0603,10kΩ_0_1"
-				(rectangle
-					(start -1.016 2.54)
-					(end 1.016 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "0603,10kΩ_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "PCM_JLCPCB-Resistors:0603,5.1kΩ"
 			(pin_numbers
 				(hide yes)
@@ -629,6 +312,426 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PCM_JLCPCB-Resistors:0603x4,10kΩ"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 1.778 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10kΩ"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+				)
+			)
+			(property "Footprint" "PCM_JLCPCB:R_0603x4"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_UNI-ROYAL-Uniroyal-Elec-4D03WGJ0103T5E_C29718.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "4 ±5% 10kΩ 62.5mW ±200ppm/°C 0603x4 Resistor Networks, Arrays ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C29718"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Stock" "929788"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Price" "0.019USD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Process" "SMT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Minimum Qty" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Attrition Qty" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Class" "Basic Component"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Category" "Resistors,Resistor Networks & Arrays"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part" "4D03WGJ0103T5E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resistance" "10kΩ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power(Watts)" "62.5mW"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Number of Resistors" "4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Number of Pins" "8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "±5%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temperature Coefficient" "±200ppm/°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0603x4,10kΩ_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "0603x4,10kΩ_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "0603x4,10kΩ_2_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "0603x4,10kΩ_3_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "0603x4,10kΩ_4_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1782,7 +1885,7 @@
 		)
 		(uuid "fd1788a4-3e7e-4763-996d-2cadf977136b")
 	)
-	(hierarchical_label "485_ADC_ADDR"
+	(hierarchical_label "NODE_ADDR_ADC"
 		(shape output)
 		(at 177.8 106.68 0)
 		(effects
@@ -1794,18 +1897,298 @@
 		(uuid "d31c1b79-0c76-4ecc-a758-39ad4b823630")
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
-		(at 129.54 62.23 0)
-		(unit 1)
+		(lib_id "PCM_JLCPCB-Resistors:0603x4,10kΩ")
+		(at 166.37 93.98 90)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "05ed6f38-d1d6-4a7e-8c78-240b26c0d115")
-		(property "Reference" "R35"
-			(at 119.38 63.5 90)
+		(fields_autoplaced yes)
+		(uuid "0e59d8f9-42d7-4881-9ee0-3b0a624fd69e")
+		(property "Reference" "R50"
+			(at 166.37 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 166.37 93.98 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:R_0603x4"
+			(at 166.37 95.758 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_UNI-ROYAL-Uniroyal-Elec-4D03WGJ0103T5E_C29718.pdf"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 ±5% 10kΩ 62.5mW ±200ppm/°C 0603x4 Resistor Networks, Arrays ROHS"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C29718"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "929788"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.019USD"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Process" "SMT"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Qty" "1"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Attrition Qty" "2"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Category" "Resistors,Resistor Networks & Arrays"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "4D03WGJ0103T5E"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "10kΩ"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number of Resistors" "4"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number of Pins" "8"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±5%"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±200ppm/°C"
+			(at 166.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "a4791005-931d-43a7-872a-01ef64c6fa18")
+		)
+		(pin "6"
+			(uuid "f11b83e1-e5a9-4dad-8ba7-8ead4ed5d28b")
+		)
+		(pin "5"
+			(uuid "f80861f0-d421-4232-a117-b3e090cfe44a")
+		)
+		(pin "1"
+			(uuid "c3cbbc6a-670b-4742-b6f0-774758906573")
+		)
+		(pin "2"
+			(uuid "01c4191a-a6b1-4ab8-b761-4072865b05e5")
+		)
+		(pin "7"
+			(uuid "3ca35947-0e0a-4c95-a800-2279b23de31e")
+		)
+		(pin "3"
+			(uuid "ca79fbab-0e72-4787-9293-50e0d2605bd4")
+		)
+		(pin "4"
+			(uuid "7e01578d-1f18-4933-8511-ef3644a08cda")
+		)
+		(instances
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "R50")
+					(unit 2)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "R12")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Resistors:0603x4,10kΩ")
+		(at 129.54 62.23 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "12206f47-143d-4952-831a-60ac83e6dfcd")
+		(property "Reference" "R63"
+			(at 119.38 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1825,7 +2208,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
+		(property "Footprint" "PCM_JLCPCB:R_0603x4"
 			(at 127.762 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -1836,7 +2219,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_UNI-ROYAL-Uniroyal-Elec-4D03WGJ0103T5E_C29718.pdf"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1847,7 +2230,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "4 ±5% 10kΩ 62.5mW ±200ppm/°C 0603x4 Resistor Networks, Arrays ROHS"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1858,7 +2241,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C29718"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1869,7 +2252,7 @@
 				)
 			)
 		)
-		(property "Stock" "51181774"
+		(property "Stock" "929788"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1880,7 +2263,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.019USD"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1902,7 +2285,7 @@
 				)
 			)
 		)
-		(property "Minimum Qty" "20"
+		(property "Minimum Qty" "1"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1913,7 +2296,7 @@
 				)
 			)
 		)
-		(property "Attrition Qty" "10"
+		(property "Attrition Qty" "2"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1935,7 +2318,7 @@
 				)
 			)
 		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
+		(property "Category" "Resistors,Resistor Networks & Arrays"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1957,7 +2340,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1002T5E"
+		(property "Part" "4D03WGJ0103T5E"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1979,7 +2362,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -1990,7 +2373,7 @@
 				)
 			)
 		)
-		(property "Type" "Thick Film Resistors"
+		(property "Number of Resistors" "4"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2001,7 +2384,7 @@
 				)
 			)
 		)
-		(property "Overload Voltage (Max)" "75V"
+		(property "Number of Pins" "8"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2012,7 +2395,7 @@
 				)
 			)
 		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
+		(property "Tolerance" "±5%"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2023,7 +2406,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Temperature Coefficient" "±200ppm/°C"
 			(at 129.54 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2034,312 +2417,58 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 129.54 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(pin "5"
+			(uuid "7971992f-8ff0-41eb-982e-7f48c4515027")
 		)
-		(pin "1"
-			(uuid "6015b648-093a-423c-a0be-b502b0abd750")
+		(pin "8"
+			(uuid "44fb66a8-2a82-414c-9798-3c34b74a660b")
 		)
 		(pin "2"
-			(uuid "e5d7cc01-2764-4fb1-b344-d80c3c2e84e9")
+			(uuid "66e9ad44-5210-46a5-9ae7-66e6e010fe90")
+		)
+		(pin "3"
+			(uuid "25fadef5-f4e9-4fdb-98d3-c049dd6ed9e3")
+		)
+		(pin "7"
+			(uuid "e1e9a9bb-877d-4310-9b1a-cd12c774044e")
+		)
+		(pin "6"
+			(uuid "935f037f-10f6-4d33-87b3-906e7bd8a1c8")
+		)
+		(pin "1"
+			(uuid "2e8ff5f4-2f5f-45fd-b3c3-f43b909cd80f")
+		)
+		(pin "4"
+			(uuid "b3cd5632-39de-43bc-8149-c80b8b78c1c8")
 		)
 		(instances
-			(project "SH002"
-				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
-					(reference "R35")
-					(unit 1)
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "R63")
+					(unit 2)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "R11")
+					(unit 2)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
-		(at 166.37 93.98 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2a4699c6-8589-4aca-983f-eb59289f60c2")
-		(property "Reference" "R39"
-			(at 165.1 96.52 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10kΩ"
-			(at 166.37 93.98 90)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 166.37 92.202 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25804"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "51181774"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.004USD"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "20"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "10"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Basic Component"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "0603WAF1002T5E"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resistance" "10kΩ"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power(Watts)" "100mW"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Type" "Thick Film Resistors"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Overload Voltage (Max)" "75V"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±1%"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 166.37 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2fb10574-5137-47f4-9f2a-5ddbd4454eb8")
-		)
-		(pin "2"
-			(uuid "cb16dc91-320f-4a05-9cf5-a6cf24e7f4e8")
-		)
-		(instances
-			(project "SH002"
-				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
-					(reference "R39")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
+		(lib_id "PCM_JLCPCB-Resistors:0603x4,10kΩ")
 		(at 132.08 62.23 0)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4a952e26-9d7e-41d8-b7cc-e8502c36b7bc")
-		(property "Reference" "R36"
-			(at 121.92 63.5 90)
+		(uuid "288cc831-7f00-42b2-a3ad-add466b5d6b2")
+		(property "Reference" "R63"
+			(at 121.92 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2359,7 +2488,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
+		(property "Footprint" "PCM_JLCPCB:R_0603x4"
 			(at 130.302 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -2370,7 +2499,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_UNI-ROYAL-Uniroyal-Elec-4D03WGJ0103T5E_C29718.pdf"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2381,7 +2510,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "4 ±5% 10kΩ 62.5mW ±200ppm/°C 0603x4 Resistor Networks, Arrays ROHS"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2392,7 +2521,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C29718"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2403,7 +2532,7 @@
 				)
 			)
 		)
-		(property "Stock" "51181774"
+		(property "Stock" "929788"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2414,7 +2543,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.019USD"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2436,7 +2565,7 @@
 				)
 			)
 		)
-		(property "Minimum Qty" "20"
+		(property "Minimum Qty" "1"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2447,7 +2576,7 @@
 				)
 			)
 		)
-		(property "Attrition Qty" "10"
+		(property "Attrition Qty" "2"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2469,7 +2598,7 @@
 				)
 			)
 		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
+		(property "Category" "Resistors,Resistor Networks & Arrays"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2491,7 +2620,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1002T5E"
+		(property "Part" "4D03WGJ0103T5E"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2513,7 +2642,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2524,7 +2653,7 @@
 				)
 			)
 		)
-		(property "Type" "Thick Film Resistors"
+		(property "Number of Resistors" "4"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2535,7 +2664,7 @@
 				)
 			)
 		)
-		(property "Overload Voltage (Max)" "75V"
+		(property "Number of Pins" "8"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2546,7 +2675,7 @@
 				)
 			)
 		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
+		(property "Tolerance" "±5%"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2557,7 +2686,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Temperature Coefficient" "±200ppm/°C"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2568,35 +2697,48 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 132.08 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(pin "5"
+			(uuid "7971992f-8ff0-41eb-982e-7f48c4515028")
 		)
-		(pin "1"
-			(uuid "fafa78a1-0c5f-4658-bbc0-6a947816cb0f")
+		(pin "8"
+			(uuid "44fb66a8-2a82-414c-9798-3c34b74a660c")
 		)
 		(pin "2"
-			(uuid "84b0ee70-59c4-403e-a7a7-159277f9795a")
+			(uuid "66e9ad44-5210-46a5-9ae7-66e6e010fe91")
+		)
+		(pin "3"
+			(uuid "25fadef5-f4e9-4fdb-98d3-c049dd6ed9e4")
+		)
+		(pin "7"
+			(uuid "e1e9a9bb-877d-4310-9b1a-cd12c774044f")
+		)
+		(pin "6"
+			(uuid "935f037f-10f6-4d33-87b3-906e7bd8a1c9")
+		)
+		(pin "1"
+			(uuid "2e8ff5f4-2f5f-45fd-b3c3-f43b909cd810")
+		)
+		(pin "4"
+			(uuid "b3cd5632-39de-43bc-8149-c80b8b78c1c9")
 		)
 		(instances
-			(project "SH002"
-				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
-					(reference "R36")
-					(unit 1)
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "R63")
+					(unit 3)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "R11")
+					(unit 3)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
-		(at 166.37 81.28 270)
+		(lib_id "PCM_JLCPCB-Resistors:0603x4,10kΩ")
+		(at 127 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2604,9 +2746,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4d971a29-0e90-4a6b-87e8-f3ccc0888ad6")
-		(property "Reference" "R38"
-			(at 165.1 83.82 90)
+		(uuid "344a87d1-4aca-4dfd-a649-a92defac3d2c")
+		(property "Reference" "R63"
+			(at 116.84 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2614,6 +2756,286 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 127 62.23 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:R_0603x4"
+			(at 125.222 62.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_UNI-ROYAL-Uniroyal-Elec-4D03WGJ0103T5E_C29718.pdf"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 ±5% 10kΩ 62.5mW ±200ppm/°C 0603x4 Resistor Networks, Arrays ROHS"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C29718"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "929788"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.019USD"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Process" "SMT"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Qty" "1"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Attrition Qty" "2"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Category" "Resistors,Resistor Networks & Arrays"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "4D03WGJ0103T5E"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "10kΩ"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number of Resistors" "4"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number of Pins" "8"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±5%"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±200ppm/°C"
+			(at 127 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "7971992f-8ff0-41eb-982e-7f48c4515029")
+		)
+		(pin "8"
+			(uuid "44fb66a8-2a82-414c-9798-3c34b74a660d")
+		)
+		(pin "2"
+			(uuid "66e9ad44-5210-46a5-9ae7-66e6e010fe92")
+		)
+		(pin "3"
+			(uuid "25fadef5-f4e9-4fdb-98d3-c049dd6ed9e5")
+		)
+		(pin "7"
+			(uuid "e1e9a9bb-877d-4310-9b1a-cd12c7740450")
+		)
+		(pin "6"
+			(uuid "935f037f-10f6-4d33-87b3-906e7bd8a1ca")
+		)
+		(pin "1"
+			(uuid "2e8ff5f4-2f5f-45fd-b3c3-f43b909cd811")
+		)
+		(pin "4"
+			(uuid "b3cd5632-39de-43bc-8149-c80b8b78c1ca")
+		)
+		(instances
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "R63")
+					(unit 1)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Resistors:0603x4,10kΩ")
+		(at 166.37 81.28 90)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "49bfe43b-cede-4e07-8886-42ffe072d7e6")
+		(property "Reference" "R50"
+			(at 166.37 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Value" "10kΩ"
@@ -2626,8 +3048,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 166.37 79.502 90)
+		(property "Footprint" "PCM_JLCPCB:R_0603x4"
+			(at 166.37 83.058 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2637,7 +3059,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_UNI-ROYAL-Uniroyal-Elec-4D03WGJ0103T5E_C29718.pdf"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2648,7 +3070,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "4 ±5% 10kΩ 62.5mW ±200ppm/°C 0603x4 Resistor Networks, Arrays ROHS"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2659,7 +3081,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C29718"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2670,7 +3092,7 @@
 				)
 			)
 		)
-		(property "Stock" "51181774"
+		(property "Stock" "929788"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2681,7 +3103,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.019USD"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2703,7 +3125,7 @@
 				)
 			)
 		)
-		(property "Minimum Qty" "20"
+		(property "Minimum Qty" "1"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2714,7 +3136,7 @@
 				)
 			)
 		)
-		(property "Attrition Qty" "10"
+		(property "Attrition Qty" "2"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2736,7 +3158,7 @@
 				)
 			)
 		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
+		(property "Category" "Resistors,Resistor Networks & Arrays"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2758,7 +3180,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1002T5E"
+		(property "Part" "4D03WGJ0103T5E"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2780,7 +3202,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2791,7 +3213,7 @@
 				)
 			)
 		)
-		(property "Type" "Thick Film Resistors"
+		(property "Number of Resistors" "4"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2802,7 +3224,7 @@
 				)
 			)
 		)
-		(property "Overload Voltage (Max)" "75V"
+		(property "Number of Pins" "8"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2813,7 +3235,7 @@
 				)
 			)
 		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
+		(property "Tolerance" "±5%"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2824,7 +3246,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Temperature Coefficient" "±200ppm/°C"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2835,28 +3257,41 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 166.37 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(pin "8"
+			(uuid "a4791005-931d-43a7-872a-01ef64c6fa19")
+		)
+		(pin "6"
+			(uuid "f11b83e1-e5a9-4dad-8ba7-8ead4ed5d28c")
+		)
+		(pin "5"
+			(uuid "f80861f0-d421-4232-a117-b3e090cfe44b")
 		)
 		(pin "1"
-			(uuid "c2eef5e0-cae5-4bf0-88cd-2cea11dbc116")
+			(uuid "c3cbbc6a-670b-4742-b6f0-774758906574")
 		)
 		(pin "2"
-			(uuid "b55e1c73-26df-4922-b866-e9dca046945e")
+			(uuid "01c4191a-a6b1-4ab8-b761-4072865b05e6")
+		)
+		(pin "7"
+			(uuid "3ca35947-0e0a-4c95-a800-2279b23de31f")
+		)
+		(pin "3"
+			(uuid "ca79fbab-0e72-4787-9293-50e0d2605bd5")
+		)
+		(pin "4"
+			(uuid "7e01578d-1f18-4933-8511-ef3644a08cdb")
 		)
 		(instances
-			(project "SH002"
-				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
-					(reference "R38")
-					(unit 1)
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "R50")
+					(unit 3)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "R12")
+					(unit 3)
 				)
 			)
 		)
@@ -2873,7 +3308,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "50e06987-abfc-4d7c-ae26-88f92d6b1c40")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR0136"
 			(at 127 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -2931,7 +3366,19 @@
 			(uuid "a42fbb68-d422-499b-be03-3f1fdbdd0c2b")
 		)
 		(instances
-			(project "SH002"
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "#PWR0136")
+					(unit 1)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "#PWR048")
+					(unit 1)
+				)
+			)
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
 					(reference "#PWR065")
 					(unit 1)
@@ -2940,25 +3387,25 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
-		(at 166.37 68.58 270)
-		(unit 1)
+		(lib_id "PCM_JLCPCB-Resistors:0603x4,10kΩ")
+		(at 166.37 68.58 90)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "58b55595-e9b2-4b1f-af87-5682f1ab3b17")
-		(property "Reference" "R37"
-			(at 165.1 71.12 90)
+		(fields_autoplaced yes)
+		(uuid "57ddedbf-b98d-4583-b476-e9a2e588ff10")
+		(property "Reference" "R50"
+			(at 166.37 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "10kΩ"
@@ -2971,8 +3418,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 166.37 66.802 90)
+		(property "Footprint" "PCM_JLCPCB:R_0603x4"
+			(at 166.37 70.358 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2982,7 +3429,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_UNI-ROYAL-Uniroyal-Elec-4D03WGJ0103T5E_C29718.pdf"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -2993,7 +3440,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "4 ±5% 10kΩ 62.5mW ±200ppm/°C 0603x4 Resistor Networks, Arrays ROHS"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3004,7 +3451,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C29718"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3015,7 +3462,7 @@
 				)
 			)
 		)
-		(property "Stock" "51181774"
+		(property "Stock" "929788"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3026,7 +3473,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.019USD"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3048,7 +3495,7 @@
 				)
 			)
 		)
-		(property "Minimum Qty" "20"
+		(property "Minimum Qty" "1"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3059,7 +3506,7 @@
 				)
 			)
 		)
-		(property "Attrition Qty" "10"
+		(property "Attrition Qty" "2"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3081,7 +3528,7 @@
 				)
 			)
 		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
+		(property "Category" "Resistors,Resistor Networks & Arrays"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3103,7 +3550,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1002T5E"
+		(property "Part" "4D03WGJ0103T5E"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3125,7 +3572,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3136,7 +3583,7 @@
 				)
 			)
 		)
-		(property "Type" "Thick Film Resistors"
+		(property "Number of Resistors" "4"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3147,7 +3594,7 @@
 				)
 			)
 		)
-		(property "Overload Voltage (Max)" "75V"
+		(property "Number of Pins" "8"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3158,7 +3605,7 @@
 				)
 			)
 		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
+		(property "Tolerance" "±5%"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3169,7 +3616,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Temperature Coefficient" "±200ppm/°C"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3180,562 +3627,41 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 166.37 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(pin "8"
+			(uuid "a4791005-931d-43a7-872a-01ef64c6fa1a")
+		)
+		(pin "6"
+			(uuid "f11b83e1-e5a9-4dad-8ba7-8ead4ed5d28d")
+		)
+		(pin "5"
+			(uuid "f80861f0-d421-4232-a117-b3e090cfe44c")
 		)
 		(pin "1"
-			(uuid "a9a5157f-7e04-4559-9e53-5cf6b7d49642")
+			(uuid "c3cbbc6a-670b-4742-b6f0-774758906575")
 		)
 		(pin "2"
-			(uuid "208acc20-da70-467b-bf3f-e982ec4c842f")
+			(uuid "01c4191a-a6b1-4ab8-b761-4072865b05e7")
+		)
+		(pin "7"
+			(uuid "3ca35947-0e0a-4c95-a800-2279b23de320")
+		)
+		(pin "3"
+			(uuid "ca79fbab-0e72-4787-9293-50e0d2605bd6")
+		)
+		(pin "4"
+			(uuid "7e01578d-1f18-4933-8511-ef3644a08cdc")
 		)
 		(instances
-			(project "SH002"
-				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
-					(reference "R37")
-					(unit 1)
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "R50")
+					(unit 4)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
-		(at 166.37 106.68 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5d83ebeb-7b6a-4bfb-8857-83a847ff8e60")
-		(property "Reference" "R40"
-			(at 165.1 109.22 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10kΩ"
-			(at 166.37 106.68 90)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 166.37 104.902 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25804"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "51181774"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.004USD"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "20"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "10"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Basic Component"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "0603WAF1002T5E"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resistance" "10kΩ"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power(Watts)" "100mW"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Type" "Thick Film Resistors"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Overload Voltage (Max)" "75V"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±1%"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 166.37 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "90927f1f-0338-4c8e-a7f0-24a13e433cef")
-		)
-		(pin "2"
-			(uuid "6f641b5c-daa9-4602-8c86-56b69b7cd75b")
-		)
-		(instances
-			(project "SH002"
-				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
-					(reference "R40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
-		(at 127 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7a662862-83d3-4f5a-9410-ff1a87ad54f1")
-		(property "Reference" "R34"
-			(at 116.84 63.5 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10kΩ"
-			(at 127 62.23 90)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
-			(at 125.222 62.23 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25804"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "51181774"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.004USD"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "20"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "10"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Basic Component"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "0603WAF1002T5E"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resistance" "10kΩ"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power(Watts)" "100mW"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Type" "Thick Film Resistors"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Overload Voltage (Max)" "75V"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±1%"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 127 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "719684e8-f240-4058-99b9-63b8a8992ee5")
-		)
-		(pin "2"
-			(uuid "48421412-af9a-456f-8373-7b2f59304c7f")
-		)
-		(instances
-			(project "SH002"
-				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
-					(reference "R34")
-					(unit 1)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "R12")
+					(unit 4)
 				)
 			)
 		)
@@ -3752,7 +3678,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8f6ed4c7-1010-426b-bd20-d4a55d7d3c6a")
-		(property "Reference" "R28"
+		(property "Reference" "R55"
 			(at 179.07 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3999,7 +3925,19 @@
 			(uuid "3b492887-0df4-4c2e-bcb0-784b0dd9d0f8")
 		)
 		(instances
-			(project "SH002"
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "R55")
+					(unit 1)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
 					(reference "R28")
 					(unit 1)
@@ -4008,18 +3946,18 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
+		(lib_id "PCM_JLCPCB-Resistors:0603x4,10kΩ")
 		(at 134.62 62.23 0)
-		(unit 1)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9bf889ab-308d-43ac-be76-89669c631b66")
-		(property "Reference" "R41"
-			(at 124.46 63.5 90)
+		(uuid "9423623b-f575-4835-8b36-91d801aa4f3c")
+		(property "Reference" "R63"
+			(at 124.46 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4039,7 +3977,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
+		(property "Footprint" "PCM_JLCPCB:R_0603x4"
 			(at 132.842 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -4050,7 +3988,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_UNI-ROYAL-Uniroyal-Elec-4D03WGJ0103T5E_C29718.pdf"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4061,7 +3999,7 @@
 				)
 			)
 		)
-		(property "Description" "100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "4 ±5% 10kΩ 62.5mW ±200ppm/°C 0603x4 Resistor Networks, Arrays ROHS"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4072,7 +4010,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C29718"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4083,7 +4021,7 @@
 				)
 			)
 		)
-		(property "Stock" "51181774"
+		(property "Stock" "929788"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4094,7 +4032,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.019USD"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4116,7 +4054,7 @@
 				)
 			)
 		)
-		(property "Minimum Qty" "20"
+		(property "Minimum Qty" "1"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4127,7 +4065,7 @@
 				)
 			)
 		)
-		(property "Attrition Qty" "10"
+		(property "Attrition Qty" "2"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4149,7 +4087,7 @@
 				)
 			)
 		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
+		(property "Category" "Resistors,Resistor Networks & Arrays"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4171,7 +4109,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1002T5E"
+		(property "Part" "4D03WGJ0103T5E"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4193,7 +4131,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4204,7 +4142,7 @@
 				)
 			)
 		)
-		(property "Type" "Thick Film Resistors"
+		(property "Number of Resistors" "4"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4215,7 +4153,7 @@
 				)
 			)
 		)
-		(property "Overload Voltage (Max)" "75V"
+		(property "Number of Pins" "8"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4226,7 +4164,7 @@
 				)
 			)
 		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
+		(property "Tolerance" "±5%"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4237,7 +4175,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Temperature Coefficient" "±200ppm/°C"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4248,27 +4186,320 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 134.62 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(pin "5"
+			(uuid "7971992f-8ff0-41eb-982e-7f48c451502a")
 		)
-		(pin "1"
-			(uuid "bd0f4781-37ff-47e2-9dcb-3065ab0f3d84")
+		(pin "8"
+			(uuid "44fb66a8-2a82-414c-9798-3c34b74a660e")
 		)
 		(pin "2"
-			(uuid "e6878a99-f20f-46c6-a860-0f7c3de11121")
+			(uuid "66e9ad44-5210-46a5-9ae7-66e6e010fe93")
+		)
+		(pin "3"
+			(uuid "25fadef5-f4e9-4fdb-98d3-c049dd6ed9e6")
+		)
+		(pin "7"
+			(uuid "e1e9a9bb-877d-4310-9b1a-cd12c7740451")
+		)
+		(pin "6"
+			(uuid "935f037f-10f6-4d33-87b3-906e7bd8a1cb")
+		)
+		(pin "1"
+			(uuid "2e8ff5f4-2f5f-45fd-b3c3-f43b909cd812")
+		)
+		(pin "4"
+			(uuid "b3cd5632-39de-43bc-8149-c80b8b78c1cb")
 		)
 		(instances
-			(project "SH002"
-				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
-					(reference "R41")
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "R63")
+					(unit 4)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "R11")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Resistors:0603x4,10kΩ")
+		(at 166.37 106.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "977eaadd-d64d-44eb-8301-9739a3529a3f")
+		(property "Reference" "R50"
+			(at 166.37 110.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10kΩ"
+			(at 166.37 106.68 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:R_0603x4"
+			(at 166.37 104.902 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_UNI-ROYAL-Uniroyal-Elec-4D03WGJ0103T5E_C29718.pdf"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 ±5% 10kΩ 62.5mW ±200ppm/°C 0603x4 Resistor Networks, Arrays ROHS"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C29718"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "929788"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.019USD"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Process" "SMT"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Qty" "1"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Attrition Qty" "2"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Category" "Resistors,Resistor Networks & Arrays"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "4D03WGJ0103T5E"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "10kΩ"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number of Resistors" "4"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number of Pins" "8"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±5%"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±200ppm/°C"
+			(at 166.37 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "a4791005-931d-43a7-872a-01ef64c6fa1b")
+		)
+		(pin "6"
+			(uuid "f11b83e1-e5a9-4dad-8ba7-8ead4ed5d28e")
+		)
+		(pin "5"
+			(uuid "f80861f0-d421-4232-a117-b3e090cfe44d")
+		)
+		(pin "1"
+			(uuid "c3cbbc6a-670b-4742-b6f0-774758906576")
+		)
+		(pin "2"
+			(uuid "01c4191a-a6b1-4ab8-b761-4072865b05e8")
+		)
+		(pin "7"
+			(uuid "3ca35947-0e0a-4c95-a800-2279b23de321")
+		)
+		(pin "3"
+			(uuid "ca79fbab-0e72-4787-9293-50e0d2605bd7")
+		)
+		(pin "4"
+			(uuid "7e01578d-1f18-4933-8511-ef3644a08cdd")
+		)
+		(instances
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -4276,7 +4507,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_DIP_x04")
-		(at 129.54 116.84 270)
+		(at 132.08 116.84 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4294,7 +4525,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "SW_DIP_x04"
@@ -4305,11 +4536,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_DIP_SPSTx04_Slide_9.78x12.34mm_W7.62mm_P2.54mm"
-			(at 129.54 116.84 0)
+			(at 132.08 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4320,7 +4551,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 116.84 0)
+			(at 132.08 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4331,7 +4562,7 @@
 			)
 		)
 		(property "Description" "4x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
-			(at 129.54 116.84 0)
+			(at 132.08 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4366,7 +4597,19 @@
 			(uuid "c80d2b60-a143-49b7-abb5-e8da28693256")
 		)
 		(instances
-			(project "SH002"
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
 					(reference "SW1")
 					(unit 1)
@@ -4386,7 +4629,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b0109d11-aeb9-46a2-8943-a1f52edf5d9f")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR0135"
 			(at 187.96 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4444,7 +4687,19 @@
 			(uuid "edf120ee-c1f7-496f-b4f6-4dae3fb062f3")
 		)
 		(instances
-			(project "SH002"
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "#PWR0135")
+					(unit 1)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
 					(reference "#PWR066")
 					(unit 1)
@@ -4464,7 +4719,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ce1c3e49-bffd-44ee-9022-0c63386b7497")
-		(property "Reference" "R27"
+		(property "Reference" "R58"
 			(at 175.26 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4712,7 +4967,19 @@
 			(uuid "2a4efb69-386e-4029-a272-dfca0957ad79")
 		)
 		(instances
-			(project "SH002"
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "R58")
+					(unit 1)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
 					(reference "R27")
 					(unit 1)
@@ -4732,7 +4999,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cfad21b8-b04e-4e9d-b593-3c319ecf6cd7")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR0134"
 			(at 127 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4790,7 +5057,19 @@
 			(uuid "5771eefc-6d7e-4b94-baca-6398eb0ca44a")
 		)
 		(instances
-			(project "SH002"
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "#PWR0134")
+					(unit 1)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
 					(reference "#PWR061")
 					(unit 1)
@@ -4810,7 +5089,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea37a4c3-85cb-4e6f-8e46-a247c029ad36")
-		(property "Reference" "R26"
+		(property "Reference" "R60"
 			(at 175.26 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5058,7 +5337,19 @@
 			(uuid "658bb1b8-6006-4b92-8edd-8df1fbc1ad56")
 		)
 		(instances
-			(project "SH002"
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "R60")
+					(unit 1)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
 					(reference "R26")
 					(unit 1)
@@ -5078,7 +5369,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f25d7411-a23d-4a39-9c29-9316d50d0f66")
-		(property "Reference" "R29"
+		(property "Reference" "R56"
 			(at 175.26 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5326,7 +5617,19 @@
 			(uuid "1c00f185-2ed5-4f48-ad58-f3527989a739")
 		)
 		(instances
-			(project "SH002"
+			(project "SH008"
+				(path "/41bc6a64-d9fd-4459-b95f-c5b46efd51bf/8edea409-ed11-405a-9e7c-1e442ea66205"
+					(reference "R56")
+					(unit 1)
+				)
+			)
+			(project "SH009"
+				(path "/438a760a-da53-4b6d-85de-9507a2291c5f/8d3affa5-74e6-4993-96eb-cb120a348bf1"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+			(project "SH001"
 				(path "/4b702fe3-f2be-4cd3-aea8-168bc8853a6e/48c56959-c9f2-4687-a5a0-3febc3156681"
 					(reference "R29")
 					(unit 1)

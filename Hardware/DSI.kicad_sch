@@ -1,0 +1,107 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "693c81b7-71a3-4f86-b710-1bddcbd872bf")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "DSI_D1_P"
+		(shape bidirectional)
+		(at 101.6 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0653e009-0cb9-4088-950d-5f74737c7321")
+	)
+	(hierarchical_label "DSI_D1_N"
+		(shape bidirectional)
+		(at 101.6 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1c1f61d0-10e8-4a82-bf82-c7fa3789d970")
+	)
+	(hierarchical_label "DSI_CLK_N"
+		(shape bidirectional)
+		(at 101.6 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2933b5c5-657c-41b4-b110-be585278ec33")
+	)
+	(hierarchical_label "DSI_I2C_SCL"
+		(shape bidirectional)
+		(at 101.6 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6400a853-6307-40c9-8a21-0d9f10fc45dc")
+	)
+	(hierarchical_label "DSI_D0_N"
+		(shape bidirectional)
+		(at 101.6 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7def44b0-1e12-4315-905d-f384b71946eb")
+	)
+	(hierarchical_label "DSI_CLK_P"
+		(shape bidirectional)
+		(at 101.6 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b0f9755e-1638-4efa-b893-2cf70d322ea8")
+	)
+	(hierarchical_label "DSI_D0_P"
+		(shape bidirectional)
+		(at 101.6 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c21229ca-098d-4100-b8b6-07dc4cc68d7c")
+	)
+	(hierarchical_label "DSI_I2C_SDA"
+		(shape bidirectional)
+		(at 101.6 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c93ddc41-9b88-4470-9a28-1377c399689e")
+	)
+	(hierarchical_label "DSI_REXT"
+		(shape bidirectional)
+		(at 101.6 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fc4af136-23b5-447a-a4d9-fddd10bcd810")
+	)
+)

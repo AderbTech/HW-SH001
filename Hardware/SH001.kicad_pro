@@ -130,7 +130,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.1014,
+        "min_clearance": 0.2,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -235,7 +235,7 @@
         },
         {
           "diameter": 0.45,
-          "drill": 0.2
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false
@@ -513,7 +513,7 @@
     ]
   },
   "meta": {
-    "filename": "SH002.kicad_pro",
+    "filename": "SH001.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -534,7 +534,7 @@
         "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.45,
-        "via_drill": 0.2,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
@@ -543,12 +543,12 @@
         "line_style": 0,
         "name": "ADC",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.625,
         "tuning_profile": "",
         "via_diameter": 0.45,
-        "via_drill": 0.2,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
@@ -557,20 +557,42 @@
         "line_style": 0,
         "name": "PWR",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.46875,
         "tuning_profile": "",
         "via_diameter": 0.45,
-        "via_drill": 0.2,
+        "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 787,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.25,
+        "name": "RS485_120R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.3,
+        "wire_width": 10
       }
     ],
     "meta": {
       "version": 5
     },
     "net_colors": null,
-    "netclass_assignments": null,
+    "netclass_assignments": {
+      "/RS485/485_N": [
+        "RS485_120R"
+      ],
+      "/RS485/485_P": [
+        "RS485_120R"
+      ]
+    },
     "netclass_patterns": [
       {
         "netclass": "PWR",
@@ -591,6 +613,14 @@
       {
         "netclass": "ADC",
         "pattern": "/ZONES_8W/ADC_ZONE(/ADC_RAW|1/ADC_RAW|2/ADC_RAW|3/ADC_RAW|4/ADC_RAW|5/ADC_RAW|6/ADC_RAW|7/ADC_RAW)"
+      },
+      {
+        "netclass": "RS485_120R",
+        "pattern": "485_P"
+      },
+      {
+        "netclass": "RS485_120R",
+        "pattern": "485_N"
       }
     ]
   },
@@ -729,26 +759,26 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "SH002.kicad_sch",
-        "name": "SH002",
+        "filename": "SH001.kicad_sch",
+        "name": "SH001",
         "uuid": "4b702fe3-f2be-4cd3-aea8-168bc8853a6e"
       }
     ],
-    "used_designators": "LCD3-5,DBG1-2",
+    "used_designators": "C29,C57,C59-60,C69-73,U5,U8",
     "variants": []
   },
   "sheets": [
     [
       "4b702fe3-f2be-4cd3-aea8-168bc8853a6e",
-      "SH002"
+      "SH001"
     ],
     [
       "f57c02cd-aac5-4d5c-83fc-e998b0a73b69",
       "DEBUG"
     ],
     [
-      "72c46102-d19f-4d5f-8567-1cd4fc42e7f9",
-      "ESP32C3"
+      "2e8eff3f-3fbb-46c9-a53e-39042e88d175",
+      "ETHERNET"
     ],
     [
       "53fd9689-fc32-4557-9fd7-08fdcb4c956a",
@@ -783,20 +813,40 @@
       "ADC_ZONE6"
     ],
     [
-      "090d09d8-94ec-4b6f-a3cb-5eb131d6b08a",
+      "17c6e13c-79c0-45a6-b008-626e0bc6950b",
+      "USB-C"
+    ],
+    [
+      "f07742bd-53de-4687-a40f-e352de5b5655",
       "ADC_ZONE7"
     ],
     [
-      "cc1cfcff-dd8f-429f-93da-132fa46b79ff",
-      "WIRESLESS"
+      "72c32821-8935-457f-a0af-4ac328b965d6",
+      "PGM_OUT"
     ],
     [
-      "48c56959-c9f2-4687-a5a0-3febc3156681",
-      "EXP_ADDR"
+      "c44acd94-0b99-48ed-87db-68bdf4914829",
+      "PGM_OUT1"
     ],
     [
-      "b26209c6-b017-486d-abe8-c1b12b9105f0",
-      "LCD_I2C"
+      "fca0477a-7ede-45d3-9a43-ee95b8f5f320",
+      "PGM_OUT2"
+    ],
+    [
+      "f6c74d6d-0a04-47e9-ae1f-f13767267e32",
+      "PGM_OUT3"
+    ],
+    [
+      "b5678c55-05de-436f-81bc-3fbbf3693e9c",
+      "USB_HOST"
+    ],
+    [
+      "7d2639f7-08ab-4275-8800-3a554319b60a",
+      "PWR_5V0"
+    ],
+    [
+      "84ce8b17-3207-42a6-a6c4-52479d749287",
+      "PWR_3V3"
     ],
     [
       "ef7cb95d-5277-467c-98f7-6c055176c1a4",
@@ -815,10 +865,6 @@
       "MEMORY"
     ],
     [
-      "f1349a7f-7ad1-4b55-b3b2-c144f4cc18e2",
-      "STM32"
-    ],
-    [
       "98560843-d624-41a8-8390-aa05047c3b70",
       "OUTPUTS"
     ],
@@ -827,12 +873,16 @@
       "ADC_ZONE"
     ],
     [
-      "ac8de510-279a-4432-8385-d67468d18eae",
-      "ST7735"
+      "b016065d-5772-48fb-a3c8-bfe2350db998",
+      "ESP32S31"
     ],
     [
-      "ef21b9af-8b37-429f-82a1-26fd47c9dbb6",
-      "DEBUG1"
+      "ea1980a4-4ca0-4678-99ee-679ff976c1c4",
+      "ETH_MAGJACK"
+    ],
+    [
+      "096d77dd-54bc-43f8-bc91-d071765fd2b0",
+      "ETH_PHY_DP83825"
     ]
   ],
   "text_variables": {},
